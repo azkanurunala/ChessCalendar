@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T07:37:50.773237+07:00",
+  "lastUpdated": "2026-12-21T08:01:31.702163+07:00",
   "sources": [
     "chess-results.com",
     "pb-percasi.com",
@@ -9,26 +9,10 @@
   ],
   "tournaments": [
     {
-      "id": "tnr1570726",
-      "name": "MINI TURNAMENT CATUR AEON MALL DELTAMAS DESEMBER 2026",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "city": "Jawa Barat",
-      "venue": "TBA",
-      "region": "Jawa Barat",
-      "type": "Rapid",
-      "category": "Open",
-      "isFIDE": false,
-      "organizer": "",
-      "sourceUrl": "https://chess-results.com/tnr1570726.aspx?lan=1",
-      "isJabodetabek": false,
-      "isBandung": false
-    },
-    {
-      "id": "social-1307884564",
+      "id": "social-2739658594",
       "name": "Turnamen catur di Tangerang Non-master #catur #caturindonesia #maincatur #lombacatur #infolomba",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "Tangerang",
       "venue": "TBA",
       "region": "Banten",
@@ -44,10 +28,10 @@
       "image": "posters/DUK1tDqE9EN.jpg"
     },
     {
-      "id": "social-4873138517",
+      "id": "social-8594177500",
       "name": "Turnamen catur",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -63,10 +47,10 @@
       "image": ""
     },
     {
-      "id": "social-7696092471",
+      "id": "social-3593041420",
       "name": "Turnamen catur",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -82,10 +66,10 @@
       "image": ""
     },
     {
-      "id": "social-4817116270",
+      "id": "social-7444624002",
       "name": "Turnamen catur",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -101,10 +85,10 @@
       "image": ""
     },
     {
-      "id": "social-4455728003",
+      "id": "social-2848162832",
       "name": "Turnamen catur",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -120,10 +104,10 @@
       "image": ""
     },
     {
-      "id": "social-1556910597",
+      "id": "social-5786011097",
       "name": "Kejuaraan Catur Cepat Pelajar Piala Wali Kota Jakarta Timur sukses digelar di Mall @bassura dengan antusias luar biasa dari 320 peserta!",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "Jakarta",
       "venue": "TBA",
       "region": "DKI Jakarta",
@@ -139,10 +123,10 @@
       "image": "posters/DTuCdSwkgjR.jpg"
     },
     {
-      "id": "social-5216792405",
+      "id": "social-7093939134",
       "name": "Turnamen catur",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -158,10 +142,10 @@
       "image": ""
     },
     {
-      "id": "social-9560820219",
+      "id": "social-1171645603",
       "name": "Hallo Teman #KebunRaya 👋🏼",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -177,10 +161,10 @@
       "image": "posters/DTC8tzjkk3-.jpg"
     },
     {
-      "id": "social-1523867545",
+      "id": "social-6520866896",
       "name": "PERLOMBAAN CATUR “KAPOLRES METRO BEKASI KOTA CUP” MERIAHKAN HUT BHAYANGKARA KE-79 DI KECAMATAN MUSTIKA JAYA",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "Bekasi",
       "venue": "TBA",
       "region": "Jawa Barat",
@@ -196,10 +180,10 @@
       "image": "posters/DLRji5MOBvK.jpg"
     },
     {
-      "id": "social-1642447353",
+      "id": "social-8225868911",
       "name": "Turnamen catur",
-      "startDate": "2026-12-20",
-      "endDate": "2027-01-19",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-20",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
