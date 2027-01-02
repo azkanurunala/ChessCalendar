@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T09:33:11.752093+07:00",
+  "lastUpdated": "2027-01-02T09:31:35.549862+07:00",
   "sources": [
     "chess-results.com",
     "pb-percasi.com",
@@ -9,26 +9,26 @@
   ],
   "tournaments": [
     {
-      "id": "tnr1577141",
-      "name": "KBJ Kumpul Kumpul Pergantian Tahun 2027",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
+      "id": "tnr1531584",
+      "name": "KELAPA GADING CHESS CLUB ( KGCC ) CATUR KLASIK",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
       "city": "Jakarta",
       "venue": "TBA",
       "region": "DKI Jakarta",
-      "type": "Rapid",
+      "type": "Standard",
       "category": "Open",
       "isFIDE": false,
       "organizer": "",
-      "sourceUrl": "https://chess-results.com/tnr1577141.aspx?lan=1",
+      "sourceUrl": "https://chess-results.com/tnr1531584.aspx?lan=1",
       "isJabodetabek": true,
       "isBandung": false
     },
     {
       "id": "tnr1577152",
       "name": "SELEKSI RANKING SISWA KONI 2027",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
       "city": "Jawa Barat",
       "venue": "TBA",
       "region": "Jawa Barat",
@@ -41,10 +41,26 @@
       "isBandung": false
     },
     {
-      "id": "social-2081452849",
+      "id": "tnr1577609",
+      "name": "TOURNAMENT CATUR SKAKMATE ARENA 2027",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "city": "Jawa Barat",
+      "venue": "JL. A. YANI NO. 806 BANDUNG Number of rounds 6 Tournament type Swiss-System Rating calculation - Dat",
+      "region": "Jawa Barat",
+      "type": "Rapid",
+      "category": "Open",
+      "isFIDE": false,
+      "organizer": "",
+      "sourceUrl": "https://chess-results.com/tnr1577609.aspx?lan=1",
+      "isJabodetabek": false,
+      "isBandung": false
+    },
+    {
+      "id": "social-8876432065",
       "name": "Turnamen catur di Tangerang Non-master #catur #caturindonesia #maincatur #lombacatur #infolomba",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "Tangerang",
       "venue": "TBA",
       "region": "Banten",
@@ -60,10 +76,10 @@
       "image": "posters/DUK1tDqE9EN.jpg"
     },
     {
-      "id": "social-8307500185",
+      "id": "social-1963564280",
       "name": "Turnamen catur",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -79,10 +95,10 @@
       "image": ""
     },
     {
-      "id": "social-4628661040",
+      "id": "social-8790644119",
       "name": "Turnamen catur",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -98,10 +114,10 @@
       "image": ""
     },
     {
-      "id": "social-1517222129",
+      "id": "social-280701196",
       "name": "Turnamen catur",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -117,10 +133,10 @@
       "image": ""
     },
     {
-      "id": "social-9182853680",
+      "id": "social-3250647918",
       "name": "Turnamen catur",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -136,10 +152,10 @@
       "image": ""
     },
     {
-      "id": "social-6161134382",
+      "id": "social-5743984260",
       "name": "Kejuaraan Catur Cepat Pelajar Piala Wali Kota Jakarta Timur sukses digelar di Mall @bassura dengan antusias luar biasa dari 320 peserta!",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "Jakarta",
       "venue": "TBA",
       "region": "DKI Jakarta",
@@ -155,10 +171,10 @@
       "image": "posters/DTuCdSwkgjR.jpg"
     },
     {
-      "id": "social-9138721556",
+      "id": "social-7038771722",
       "name": "Turnamen catur",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -174,10 +190,10 @@
       "image": ""
     },
     {
-      "id": "social-6619455860",
+      "id": "social-8455757587",
       "name": "Hallo Teman #KebunRaya 👋🏼",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
@@ -193,10 +209,10 @@
       "image": "posters/DTC8tzjkk3-.jpg"
     },
     {
-      "id": "social-1176808721",
+      "id": "social-1601108012",
       "name": "PERLOMBAAN CATUR “KAPOLRES METRO BEKASI KOTA CUP” MERIAHKAN HUT BHAYANGKARA KE-79 DI KECAMATAN MUSTIKA JAYA",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "Bekasi",
       "venue": "TBA",
       "region": "Jawa Barat",
@@ -212,10 +228,10 @@
       "image": "posters/DLRji5MOBvK.jpg"
     },
     {
-      "id": "social-4330766233",
+      "id": "social-4772645584",
       "name": "Turnamen catur",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-01",
       "city": "TBA",
       "venue": "TBA",
       "region": "Indonesia",
